@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public enum WashTool
@@ -21,17 +22,31 @@ public class DirtSpot : MonoBehaviour
     [SerializeField] private SpriteRenderer foamRenderer;
     [SerializeField] private SpriteRenderer waterRenderer;
     [SerializeField] private SpotState state = SpotState.Dirt;
+    [SerializeField] private float fadeDuration = 0.25f;
+
+    private Coroutine fadeRoutine;
+    private bool isTransitioning;
 
     public SpotState State => state;
     public float CleanProgress => (int)state / 3f;
 
     private void Awake()
     {
-        UpdateLayers();
+        ResetLayer(dirtRenderer, state == SpotState.Dirt);
+        ResetLayer(foamRenderer, state == SpotState.Foam);
+        ResetLayer(waterRenderer, state == SpotState.Water);
     }
 
     public bool TryClean(WashTool tool, out string message)
     {
+        if (isTransitioning)
+        {
+            message = string.Empty;
+            return false;
+        }
+
+        SpriteRenderer previousRenderer = GetRenderer(state);
+
         switch (state)
         {
             case SpotState.Dirt:
@@ -69,19 +84,78 @@ public class DirtSpot : MonoBehaviour
                 return false;
         }
 
-        UpdateLayers();
+        SpriteRenderer nextRenderer = GetRenderer(state);
+        if (fadeRoutine != null)
+            StopCoroutine(fadeRoutine);
+
+        fadeRoutine = StartCoroutine(FadeLayers(previousRenderer, nextRenderer));
         return true;
     }
 
-    private void UpdateLayers()
+    private IEnumerator FadeLayers(SpriteRenderer from, SpriteRenderer to)
     {
-        if (dirtRenderer != null)
-            dirtRenderer.enabled = state == SpotState.Dirt;
+        isTransitioning = true;
 
-        if (foamRenderer != null)
-            foamRenderer.enabled = state == SpotState.Foam;
+        if (to != null)
+        {
+            to.enabled = true;
+            SetAlpha(to, 0f);
+        }
 
-        if (waterRenderer != null)
-            waterRenderer.enabled = state == SpotState.Water;
+        float elapsed = 0f;
+        float duration = Mathf.Max(0.01f, fadeDuration);
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / duration);
+
+            if (from != null)
+                SetAlpha(from, 1f - t);
+
+            if (to != null)
+                SetAlpha(to, t);
+
+            yield return null;
+        }
+
+        if (from != null)
+        {
+            SetAlpha(from, 1f);
+            from.enabled = false;
+        }
+
+        if (to != null)
+            SetAlpha(to, 1f);
+
+        isTransitioning = false;
+        fadeRoutine = null;
+    }
+
+    private SpriteRenderer GetRenderer(SpotState spotState)
+    {
+        switch (spotState)
+        {
+            case SpotState.Dirt: return dirtRenderer;
+            case SpotState.Foam: return foamRenderer;
+            case SpotState.Water: return waterRenderer;
+            default: return null;
+        }
+    }
+
+    private static void ResetLayer(SpriteRenderer renderer, bool visible)
+    {
+        if (renderer == null)
+            return;
+
+        renderer.enabled = visible;
+        SetAlpha(renderer, 1f);
+    }
+
+    private static void SetAlpha(SpriteRenderer renderer, float alpha)
+    {
+        Color color = renderer.color;
+        color.a = alpha;
+        renderer.color = color;
     }
 }
