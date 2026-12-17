@@ -37,6 +37,21 @@ public class DirtSpot : MonoBehaviour
         ResetLayer(waterRenderer, state == SpotState.Water);
     }
 
+    public void ResetSpot()
+    {
+        if (fadeRoutine != null)
+        {
+            StopCoroutine(fadeRoutine);
+            fadeRoutine = null;
+        }
+
+        isTransitioning = false;
+        state = SpotState.Dirt;
+        ResetLayer(dirtRenderer, true);
+        ResetLayer(foamRenderer, false);
+        ResetLayer(waterRenderer, false);
+    }
+
     public bool TryClean(WashTool tool, out string message)
     {
         if (isTransitioning)
@@ -103,12 +118,10 @@ public class DirtSpot : MonoBehaviour
         }
 
         float elapsed = 0f;
-        float duration = Mathf.Max(0.01f, fadeDuration);
-
-        while (elapsed < duration)
+        while (elapsed < fadeDuration)
         {
             elapsed += Time.deltaTime;
-            float t = Mathf.Clamp01(elapsed / duration);
+            float t = Mathf.Clamp01(elapsed / fadeDuration);
 
             if (from != null)
                 SetAlpha(from, 1f - t);
@@ -145,9 +158,6 @@ public class DirtSpot : MonoBehaviour
 
     private static void ResetLayer(SpriteRenderer renderer, bool visible)
     {
-        if (renderer == null)
-            return;
-
         renderer.enabled = visible;
         SetAlpha(renderer, 1f);
     }

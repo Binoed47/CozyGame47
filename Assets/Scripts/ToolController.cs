@@ -5,9 +5,11 @@ using UnityEngine.InputSystem;
 public class ToolController : MonoBehaviour
 {
     [SerializeField] private CarWash carWash;
+    [SerializeField] private AudioController audioController;
     [SerializeField] private Camera mainCamera;
     [SerializeField] private Transform toolCursor;
     [SerializeField] private SpriteRenderer toolRenderer;
+    [SerializeField] private Animator toolAnimator;
     [SerializeField] private Sprite spongeSprite;
     [SerializeField] private Sprite waterSprite;
     [SerializeField] private Sprite microfiberSprite;
@@ -18,14 +20,14 @@ public class ToolController : MonoBehaviour
 
     private void OnEnable()
     {
-        if (carWash != null)
-            carWash.OnToolChanged += UpdateToolSprite;
+        carWash.OnToolChanged += UpdateToolSprite;
     }
 
     private void OnDisable()
     {
-        if (carWash != null)
-            carWash.OnToolChanged -= UpdateToolSprite;
+        carWash.OnToolChanged -= UpdateToolSprite;
+        toolAnimator.SetBool("IsScrubbing", false);
+        audioController.SetScrubbing(false, WashTool.Sponge);
     }
 
     private void Start()
@@ -33,15 +35,11 @@ public class ToolController : MonoBehaviour
         if (mainCamera == null)
             mainCamera = Camera.main;
 
-        if (carWash != null)
-            UpdateToolSprite(carWash.CurrentTool);
+        UpdateToolSprite(carWash.CurrentTool);
     }
 
     private void Update()
     {
-        if (carWash == null)
-            return;
-
         var keyboard = Keyboard.current;
         if (keyboard != null)
         {
@@ -54,23 +52,21 @@ public class ToolController : MonoBehaviour
         }
 
         var mouse = Mouse.current;
-        if (mouse == null || mainCamera == null)
+        if (mouse == null)
             return;
 
         Vector2 screenPos = mouse.position.ReadValue();
         Vector3 worldPos = mainCamera.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, -mainCamera.transform.position.z));
         worldPos.z = 0f;
+        toolCursor.position = worldPos;
 
-        if (toolCursor != null)
-            toolCursor.position = worldPos;
+        bool pointerOverUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+        bool isScrubbing = mouse.leftButton.isPressed && !pointerOverUI;
 
-        if (!mouse.leftButton.isPressed)
-            return;
+        toolAnimator.SetBool("IsScrubbing", isScrubbing);
+        audioController.SetScrubbing(isScrubbing, carWash.CurrentTool);
 
-        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
-            return;
-
-        if (Time.time < nextScrubTime)
+        if (!isScrubbing || Time.time < nextScrubTime)
             return;
 
         Collider2D hit = Physics2D.OverlapPoint(worldPos, dirtLayerMask);
@@ -83,9 +79,6 @@ public class ToolController : MonoBehaviour
 
     private void UpdateToolSprite(WashTool tool)
     {
-        if (toolRenderer == null)
-            return;
-
         switch (tool)
         {
             case WashTool.Sponge:
