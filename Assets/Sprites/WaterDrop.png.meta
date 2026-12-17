@@ -1,0 +1,2992 @@
+fileFormatVersion: 2
+guid: ac34d8bfe4199874b999bbe32c9792c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2015825873862102229
+    second: WaterDrop_0
+  - first:
+      213: 103877504359999057
+    second: WaterDrop_1
+  - first:
+      213: -3671890016355388507
+    second: WaterDrop_2
+  - first:
+      213: 943270827492141567
+    second: WaterDrop_3
+  - first:
+      213: -3979106826663158573
+    second: WaterDrop_4
+  - first:
+      213: 6989516237656069690
+    second: WaterDrop_5
+  - first:
+      213: -2367331379995979509
+    second: WaterDrop_6
+  - first:
+      213: 6328940938906961547
+    second: WaterDrop_7
+  - first:
+      213: -8006276790365057486
+    second: WaterDrop_8
+  - first:
+      213: 2861464363380686193
+    second: WaterDrop_9
+  - first:
+      213: -4667434954933111265
+    second: WaterDrop_10
+  - first:
+      213: 7596391575758373318
+    second: WaterDrop_11
+  - first:
+      213: -8664979111594472568
+    second: WaterDrop_12
+  - first:
+      213: -3031268113649483098
+    second: WaterDrop_13
+  - first:
+      213: -272476661394198228
+    second: WaterDrop_14
+  - first:
+      213: 7540798271270158714
+    second: WaterDrop_15
+  - first:
+      213: -1042550317722504024
+    second: WaterDrop_16
+  - first:
+      213: -6038551145326119007
+    second: WaterDrop_17
+  - first:
+      213: 8449189039621781458
+    second: WaterDrop_18
+  - first:
+      213: -6378515102507380821
+    second: WaterDrop_19
+  - first:
+      213: 4705706651165924878
+    second: WaterDrop_20
+  - first:
+      213: -4807628884950494981
+    second: WaterDrop_21
+  - first:
+      213: -4296758034009031822
+    second: WaterDrop_22
+  - first:
+      213: 4025186733845182670
+    second: WaterDrop_23
+  - first:
+      213: -1843394812896229595
+    second: WaterDrop_24
+  - first:
+      213: 3146131670157141366
+    second: WaterDrop_25
+  - first:
+      213: -7217433492071055727
+    second: WaterDrop_26
+  - first:
+      213: 5522032666515383469
+    second: WaterDrop_27
+  - first:
+      213: -9016407981204977533
+    second: WaterDrop_28
+  - first:
+      213: -4204774055094889976
+    second: WaterDrop_29
+  - first:
+      213: 5762881371590188963
+    second: WaterDrop_30
+  - first:
+      213: -6314486081640629
+    second: WaterDrop_31
+  - first:
+      213: -6514432784626444365
+    second: WaterDrop_32
+  - first:
+      213: -7368276644359229478
+    second: WaterDrop_33
+  - first:
+      213: 5277314900912064054
+    second: WaterDrop_34
+  - first:
+      213: -2207020892229557687
+    second: WaterDrop_35
+  - first:
+      213: 8275318368101923060
+    second: WaterDrop_36
+  - first:
+      213: -9157555507446682147
+    second: WaterDrop_37
+  - first:
+      213: -7566739001641197966
+    second: WaterDrop_38
+  - first:
+      213: 5279416606460932022
+    second: WaterDrop_39
+  - first:
+      213: -351304282273297410
+    second: WaterDrop_40
+  - first:
+      213: 4256181199951745896
+    second: WaterDrop_41
+  - first:
+      213: 3723157901688110078
+    second: WaterDrop_42
+  - first:
+      213: -7563101774332218676
+    second: WaterDrop_43
+  - first:
+      213: -2697179943459834524
+    second: WaterDrop_44
+  - first:
+      213: 5865861598838559751
+    second: WaterDrop_45
+  - first:
+      213: -6396550565038520389
+    second: WaterDrop_46
+  - first:
+      213: -5277517627031096720
+    second: WaterDrop_47
+  - first:
+      213: -2467346484547620282
+    second: WaterDrop_48
+  - first:
+      213: -6052042693036030338
+    second: WaterDrop_49
+  - first:
+      213: -325099191382085386
+    second: WaterDrop_50
+  - first:
+      213: -977956976838349107
+    second: WaterDrop_51
+  - first:
+      213: -4252582863088691562
+    second: WaterDrop_52
+  - first:
+      213: 4165202682644794480
+    second: WaterDrop_53
+  - first:
+      213: 3987889653752715433
+    second: WaterDrop_54
+  - first:
+      213: 8450649761496170183
+    second: WaterDrop_55
+  - first:
+      213: -8783196411140734507
+    second: WaterDrop_56
+  - first:
+      213: 2236058724923221094
+    second: WaterDrop_57
+  - first:
+      213: 7492050697740412353
+    second: WaterDrop_58
+  - first:
+      213: -6733995125882103159
+    second: WaterDrop_59
+  - first:
+      213: -4403521150192076780
+    second: WaterDrop_60
+  - first:
+      213: 4882885866245476000
+    second: WaterDrop_61
+  - first:
+      213: -5704566274132679215
+    second: WaterDrop_62
+  - first:
+      213: 6819349813422834343
+    second: WaterDrop_63
+  - first:
+      213: 4321615481731401238
+    second: WaterDrop_64
+  - first:
+      213: 2233323860831782614
+    second: WaterDrop_65
+  - first:
+      213: -7469360906015775303
+    second: WaterDrop_66
+  - first:
+      213: 214857859797643943
+    second: WaterDrop_67
+  - first:
+      213: -8176020536647267678
+    second: WaterDrop_68
+  - first:
+      213: 9026283876655084688
+    second: WaterDrop_69
+  - first:
+      213: -5375183082084807676
+    second: WaterDrop_70
+  - first:
+      213: -8797231531564536097
+    second: WaterDrop_71
+  - first:
+      213: -3373244327614214279
+    second: WaterDrop_72
+  - first:
+      213: 2075403077879692002
+    second: WaterDrop_73
+  - first:
+      213: -8100097860569270949
+    second: WaterDrop_74
+  - first:
+      213: 5412112706506005316
+    second: WaterDrop_75
+  - first:
+      213: -1780478715691516100
+    second: WaterDrop_76
+  - first:
+      213: 2615905061003196336
+    second: WaterDrop_77
+  - first:
+      213: 6273573488526198895
+    second: WaterDrop_78
+  - first:
+      213: 5582890535481190694
+    second: WaterDrop_79
+  - first:
+      213: -491583503860043403
+    second: WaterDrop_80
+  - first:
+      213: 7020919238891375661
+    second: WaterDrop_81
+  - first:
+      213: 6546460454103477043
+    second: WaterDrop_82
+  - first:
+      213: 9187733612734308727
+    second: WaterDrop_83
+  - first:
+      213: 4245155074696133902
+    second: WaterDrop_84
+  - first:
+      213: 2804227185816948773
+    second: WaterDrop_85
+  - first:
+      213: 5836867038706792727
+    second: WaterDrop_86
+  - first:
+      213: 7554511608470096003
+    second: WaterDrop_87
+  - first:
+      213: -3266747704156353753
+    second: WaterDrop_88
+  - first:
+      213: -2998943109097659968
+    second: WaterDrop_89
+  - first:
+      213: -4379075418546334836
+    second: WaterDrop_90
+  - first:
+      213: -6006840294525562302
+    second: WaterDrop_91
+  - first:
+      213: -9152318153843116951
+    second: WaterDrop_92
+  - first:
+      213: 2414963411685602766
+    second: WaterDrop_93
+  - first:
+      213: 7786963325918641866
+    second: WaterDrop_94
+  - first:
+      213: -8683098632010425803
+    second: WaterDrop_95
+  - first:
+      213: -5556007599650152057
+    second: WaterDrop_96
+  - first:
+      213: -2599506412542552506
+    second: WaterDrop_97
+  - first:
+      213: -2681514414158425811
+    second: WaterDrop_98
+  - first:
+      213: 8620099757758053598
+    second: WaterDrop_99
+  - first:
+      213: -7130694857126949822
+    second: WaterDrop_100
+  - first:
+      213: -5430774736660291585
+    second: WaterDrop_101
+  - first:
+      213: 8695203434432452441
+    second: WaterDrop_102
+  - first:
+      213: -2479011205176667260
+    second: WaterDrop_103
+  - first:
+      213: 7329841355748356974
+    second: WaterDrop_104
+  - first:
+      213: 6026858958808466791
+    second: WaterDrop_105
+  - first:
+      213: 2675774746865594911
+    second: WaterDrop_106
+  - first:
+      213: 1194622795854726595
+    second: WaterDrop_107
+  - first:
+      213: -949137866758022198
+    second: WaterDrop_108
+  - first:
+      213: 8050152015069076594
+    second: WaterDrop_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterDrop_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23786b4c095604e0800000000000000
+      internalID: -2015825873862102229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 64
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15628833a0c017100800000000000000
+      internalID: 103877504359999057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_2
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 5
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a375d01c73da0dc0800000000000000
+      internalID: -3671890016355388507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_3
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 14
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff968a7e1db271d00800000000000000
+      internalID: 943270827492141567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_4
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 45
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc19616c6f57c8c0800000000000000
+      internalID: -3979106826663158573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_5
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 36
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3690517cffbff060800000000000000
+      internalID: 6989516237656069690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_6
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 34
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0154bd07ac852fd0800000000000000
+      internalID: -2367331379995979509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_7
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 18
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b860af3704ae4d750800000000000000
+      internalID: 6328940938906961547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_8
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 63
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e06d0adadf3e090800000000000000
+      internalID: -8006276790365057486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_9
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dbeb48da6f5b720800000000000000
+      internalID: 2861464363380686193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_10
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 6
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1678fa33a0f93fb0800000000000000
+      internalID: -4667434954933111265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_11
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c109d704edcb6960800000000000000
+      internalID: 7596391575758373318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_12
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 2
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b4b33386fcfb780800000000000000
+      internalID: -8664979111594472568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_13
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 21
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a244f206b5cee5d0800000000000000
+      internalID: -3031268113649483098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_14
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 65
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21b30c8be7f73cf0800000000000000
+      internalID: -272476661394198228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_15
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 38
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7100f9231c46a860800000000000000
+      internalID: 7540798271270158714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_16
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 6
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4fdab720e1881f0800000000000000
+      internalID: -1042550317722504024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_17
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7fec81ab1c23ca0800000000000000
+      internalID: -6038551145326119007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_18
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7b7c27aac814570800000000000000
+      internalID: 8449189039621781458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_19
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 31
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf45902f46fa77a0800000000000000
+      internalID: -6378515102507380821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_20
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 17
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e10ff64470e4140800000000000000
+      internalID: 4705706651165924878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_21
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 66
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf05e94400fd74db0800000000000000
+      internalID: -4807628884950494981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_22
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 49
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bf5115559de54c0800000000000000
+      internalID: -4296758034009031822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_23
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 22
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8f47112065cd730800000000000000
+      internalID: 4025186733845182670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_24
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 56
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527c5843f22fa66e0800000000000000
+      internalID: -1843394812896229595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_25
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675a258c51e49ab20800000000000000
+      internalID: 3146131670157141366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_26
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 50
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ef8138a7686db90800000000000000
+      internalID: -7217433492071055727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_27
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4a0c5047332ac40800000000000000
+      internalID: 5522032666515383469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_28
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 28
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388c74a46b84fd280800000000000000
+      internalID: -9016407981204977533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_29
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 40
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8025a455644a5a5c0800000000000000
+      internalID: -4204774055094889976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_30
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 5
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af595c031ed9ff40800000000000000
+      internalID: 5762881371590188963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_31
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 76
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b472a24220199eff0800000000000000
+      internalID: -6314486081640629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_32
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 71
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b79e27b5e51895a0800000000000000
+      internalID: -6514432784626444365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_33
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 17
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf29264e6f9eb990800000000000000
+      internalID: -7368276644359229478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_34
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 48
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6364db421f9cc3940800000000000000
+      internalID: 5277314900912064054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_35
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 40
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942aaca11361f51e0800000000000000
+      internalID: -2207020892229557687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_36
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 62
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8faf51636d7d270800000000000000
+      internalID: 8275318368101923060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_37
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 2
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddde7b7e8c3d9e080800000000000000
+      internalID: -9157555507446682147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_38
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 66
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e1513e7fa8df690800000000000000
+      internalID: -7566739001641197966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_39
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfe6699e61444940800000000000000
+      internalID: 5279416606460932022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_40
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 54
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbc607dd9aef1bf0800000000000000
+      internalID: -351304282273297410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_41
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 2
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863d1da404ef01b30800000000000000
+      internalID: 4256181199951745896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_42
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 11
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbfecca2605ba330800000000000000
+      internalID: 3723157901688110078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_43
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 83
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc23dccd1077a0790800000000000000
+      internalID: -7563101774332218676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_44
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 42
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465b4c6b121b19ad0800000000000000
+      internalID: -2697179943459834524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_45
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 46
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7049064ab0ab76150800000000000000
+      internalID: 5865861598838559751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_46
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 34
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb70e07c623ea37a0800000000000000
+      internalID: -6396550565038520389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_47
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 17
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072f2f00ead72c6b0800000000000000
+      internalID: -5277517627031096720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_48
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 9
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642fab2e17932cdd0800000000000000
+      internalID: -2467346484547620282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_49
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 94
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76c61c5c33d20ca0800000000000000
+      internalID: -6052042693036030338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_50
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f077e402040d7bf0800000000000000
+      internalID: -325099191382085386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_51
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 58
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce6fed9f499d62f0800000000000000
+      internalID: -977956976838349107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_52
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 22
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6965fabca6acbf4c0800000000000000
+      internalID: -4252582863088691562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_53
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 89
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c0c8c85c5cdc930800000000000000
+      internalID: 4165202682644794480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_54
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 35
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8d267e284d75730800000000000000
+      internalID: 3987889653752715433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_55
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 79
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cef7334f2db64570800000000000000
+      internalID: 8450649761496170183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_56
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d188714661db1680800000000000000
+      internalID: -8783196411140734507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_57
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 49
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66426fb2093180f10800000000000000
+      internalID: 2236058724923221094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_58
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 14
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5e80e3a6c19f760800000000000000
+      internalID: 7492050697740412353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_59
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ad59a7c1b0c82a0800000000000000
+      internalID: -6733995125882103159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_60
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 48
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418b1e148dc83e2c0800000000000000
+      internalID: -4403521150192076780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_61
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 39
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae465023de73c340800000000000000
+      internalID: 4882885866245476000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_62
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 84
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5e5a0a23f45d0b0800000000000000
+      internalID: -5704566274132679215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_63
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 30
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2c13c568233ae50800000000000000
+      internalID: 6819349813422834343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_64
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 41
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616cd6c326679fb30800000000000000
+      internalID: 4321615481731401238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_65
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 111
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d64841083c5efe10800000000000000
+      internalID: 2233323860831782614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_66
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 47
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b56db194df775890800000000000000
+      internalID: -7469360906015775303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_67
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 24
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2707ac5145bf200800000000000000
+      internalID: 214857859797643943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_68
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 82
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa47dce3a0f88e80800000000000000
+      internalID: -8176020536647267678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_69
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 2
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094bcddcc5dc34d70800000000000000
+      internalID: 9026283876655084688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_70
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 77
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c45ad37738765b0800000000000000
+      internalID: -5375183082084807676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_71
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 32
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeea322884f9e580800000000000000
+      internalID: -8797231531564536097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_72
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 8
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f04fff724df21d0800000000000000
+      internalID: -3373244327614214279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_73
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea75c67a105dcc10800000000000000
+      internalID: 2075403077879692002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_74
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 23
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55fdd679eba69f80800000000000000
+      internalID: -8100097860569270949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_75
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 50
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b1babf4dfab1b40800000000000000
+      internalID: 5412112706506005316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_76
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 20
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f301d9a087a47e0800000000000000
+      internalID: -1780478715691516100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_77
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 77
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7fd371bcf8d4420800000000000000
+      internalID: 2615905061003196336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_78
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6889e759d5301750800000000000000
+      internalID: 6273573488526198895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_79
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6292f33dc596a7d40800000000000000
+      internalID: 5582890535481190694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_80
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 47
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571faf2686b8d29f0800000000000000
+      internalID: -491583503860043403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_81
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 62
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c83de69d05f6160800000000000000
+      internalID: 7020919238891375661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_82
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 58
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33beafe2913b9da50800000000000000
+      internalID: 6546460454103477043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_83
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 73
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771e1f5ca03618f70800000000000000
+      internalID: 9187733612734308727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_84
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0db5b37c02d9ea30800000000000000
+      internalID: 4245155074696133902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_85
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 4
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520dc10a4cd9ae620800000000000000
+      internalID: 2804227185816948773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_86
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 53
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719fd4b85a7b00150800000000000000
+      internalID: 5836867038706792727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_87
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 16
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388cc6a484407d860800000000000000
+      internalID: 7554511608470096003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_88
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 23
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b00f2654e2aa2d0800000000000000
+      internalID: -3266747704156353753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_89
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 43
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1e0a0a12d9166d0800000000000000
+      internalID: -2998943109097659968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_90
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 63
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8396e0bb166a33c0800000000000000
+      internalID: -4379075418546334836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_91
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 93
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2421d46e39a63aca0800000000000000
+      internalID: -6006840294525562302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_92
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96472d0512f6cf080800000000000000
+      internalID: -9152318153843116951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_93
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 48
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5f51b8d6ca38120800000000000000
+      internalID: 2414963411685602766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_94
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 36
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceff5843e9d01c60800000000000000
+      internalID: 7786963325918641866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_95
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 48
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a96599ccf6f7780800000000000000
+      internalID: -8683098632010425803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_96
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 56
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7816b7d668815e2b0800000000000000
+      internalID: -5556007599650152057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_97
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6461d09c0b2bcebd0800000000000000
+      internalID: -2599506412542552506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_98
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 77
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d215ffbf8d859cad0800000000000000
+      internalID: -2681514414158425811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_99
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc7995fe0fb0a770800000000000000
+      internalID: 8620099757758053598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_100
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 96
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c4e37beceaa0d90800000000000000
+      internalID: -7130694857126949822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_101
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff9236862302a4b0800000000000000
+      internalID: -5430774736660291585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_102
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 64
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9575a1754719ba870800000000000000
+      internalID: 8695203434432452441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_103
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 34
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4835b397178c89dd0800000000000000
+      internalID: -2479011205176667260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_104
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 99
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63395db0e3d8b560800000000000000
+      internalID: 7329841355748356974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_105
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765c8279a44b3a350800000000000000
+      internalID: 6026858958808466791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_106
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 114
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1272e594f2422520800000000000000
+      internalID: 2675774746865594911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_107
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 90
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5418b7a17249010800000000000000
+      internalID: 1194622795854726595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_108
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb1401932cf3d2f0800000000000000
+      internalID: -949137866758022198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop_109
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 95
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c561e2b92e7bf60800000000000000
+      internalID: 8050152015069076594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterDrop_0: -2015825873862102229
+      WaterDrop_1: 103877504359999057
+      WaterDrop_10: -4667434954933111265
+      WaterDrop_100: -7130694857126949822
+      WaterDrop_101: -5430774736660291585
+      WaterDrop_102: 8695203434432452441
+      WaterDrop_103: -2479011205176667260
+      WaterDrop_104: 7329841355748356974
+      WaterDrop_105: 6026858958808466791
+      WaterDrop_106: 2675774746865594911
+      WaterDrop_107: 1194622795854726595
+      WaterDrop_108: -949137866758022198
+      WaterDrop_109: 8050152015069076594
+      WaterDrop_11: 7596391575758373318
+      WaterDrop_12: -8664979111594472568
+      WaterDrop_13: -3031268113649483098
+      WaterDrop_14: -272476661394198228
+      WaterDrop_15: 7540798271270158714
+      WaterDrop_16: -1042550317722504024
+      WaterDrop_17: -6038551145326119007
+      WaterDrop_18: 8449189039621781458
+      WaterDrop_19: -6378515102507380821
+      WaterDrop_2: -3671890016355388507
+      WaterDrop_20: 4705706651165924878
+      WaterDrop_21: -4807628884950494981
+      WaterDrop_22: -4296758034009031822
+      WaterDrop_23: 4025186733845182670
+      WaterDrop_24: -1843394812896229595
+      WaterDrop_25: 3146131670157141366
+      WaterDrop_26: -7217433492071055727
+      WaterDrop_27: 5522032666515383469
+      WaterDrop_28: -9016407981204977533
+      WaterDrop_29: -4204774055094889976
+      WaterDrop_3: 943270827492141567
+      WaterDrop_30: 5762881371590188963
+      WaterDrop_31: -6314486081640629
+      WaterDrop_32: -6514432784626444365
+      WaterDrop_33: -7368276644359229478
+      WaterDrop_34: 5277314900912064054
+      WaterDrop_35: -2207020892229557687
+      WaterDrop_36: 8275318368101923060
+      WaterDrop_37: -9157555507446682147
+      WaterDrop_38: -7566739001641197966
+      WaterDrop_39: 5279416606460932022
+      WaterDrop_4: -3979106826663158573
+      WaterDrop_40: -351304282273297410
+      WaterDrop_41: 4256181199951745896
+      WaterDrop_42: 3723157901688110078
+      WaterDrop_43: -7563101774332218676
+      WaterDrop_44: -2697179943459834524
+      WaterDrop_45: 5865861598838559751
+      WaterDrop_46: -6396550565038520389
+      WaterDrop_47: -5277517627031096720
+      WaterDrop_48: -2467346484547620282
+      WaterDrop_49: -6052042693036030338
+      WaterDrop_5: 6989516237656069690
+      WaterDrop_50: -325099191382085386
+      WaterDrop_51: -977956976838349107
+      WaterDrop_52: -4252582863088691562
+      WaterDrop_53: 4165202682644794480
+      WaterDrop_54: 3987889653752715433
+      WaterDrop_55: 8450649761496170183
+      WaterDrop_56: -8783196411140734507
+      WaterDrop_57: 2236058724923221094
+      WaterDrop_58: 7492050697740412353
+      WaterDrop_59: -6733995125882103159
+      WaterDrop_6: -2367331379995979509
+      WaterDrop_60: -4403521150192076780
+      WaterDrop_61: 4882885866245476000
+      WaterDrop_62: -5704566274132679215
+      WaterDrop_63: 6819349813422834343
+      WaterDrop_64: 4321615481731401238
+      WaterDrop_65: 2233323860831782614
+      WaterDrop_66: -7469360906015775303
+      WaterDrop_67: 214857859797643943
+      WaterDrop_68: -8176020536647267678
+      WaterDrop_69: 9026283876655084688
+      WaterDrop_7: 6328940938906961547
+      WaterDrop_70: -5375183082084807676
+      WaterDrop_71: -8797231531564536097
+      WaterDrop_72: -3373244327614214279
+      WaterDrop_73: 2075403077879692002
+      WaterDrop_74: -8100097860569270949
+      WaterDrop_75: 5412112706506005316
+      WaterDrop_76: -1780478715691516100
+      WaterDrop_77: 2615905061003196336
+      WaterDrop_78: 6273573488526198895
+      WaterDrop_79: 5582890535481190694
+      WaterDrop_8: -8006276790365057486
+      WaterDrop_80: -491583503860043403
+      WaterDrop_81: 7020919238891375661
+      WaterDrop_82: 6546460454103477043
+      WaterDrop_83: 9187733612734308727
+      WaterDrop_84: 4245155074696133902
+      WaterDrop_85: 2804227185816948773
+      WaterDrop_86: 5836867038706792727
+      WaterDrop_87: 7554511608470096003
+      WaterDrop_88: -3266747704156353753
+      WaterDrop_89: -2998943109097659968
+      WaterDrop_9: 2861464363380686193
+      WaterDrop_90: -4379075418546334836
+      WaterDrop_91: -6006840294525562302
+      WaterDrop_92: -9152318153843116951
+      WaterDrop_93: 2414963411685602766
+      WaterDrop_94: 7786963325918641866
+      WaterDrop_95: -8683098632010425803
+      WaterDrop_96: -5556007599650152057
+      WaterDrop_97: -2599506412542552506
+      WaterDrop_98: -2681514414158425811
+      WaterDrop_99: 8620099757758053598
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
