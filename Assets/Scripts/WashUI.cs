@@ -8,7 +8,6 @@ public class WashUI : MonoBehaviour
     [SerializeField] private AudioController audioController;
     [SerializeField] private Image fillImage;
     [SerializeField] private TMP_Text percentText;
-    [SerializeField] private TMP_Text hintText;
     [SerializeField] private TMP_Text levelText;
     [SerializeField] private Button spongeButton;
     [SerializeField] private Button waterButton;
@@ -35,7 +34,6 @@ public class WashUI : MonoBehaviour
     {
         carWash.OnCleanlinessChanged += UpdateCleanliness;
         carWash.OnToolChanged += UpdateTool;
-        carWash.OnFeedback += ShowFeedback;
         carWash.OnLevelChanged += UpdateLevel;
         carWash.OnWashCompleted += ShowCompleted;
     }
@@ -44,7 +42,6 @@ public class WashUI : MonoBehaviour
     {
         carWash.OnCleanlinessChanged -= UpdateCleanliness;
         carWash.OnToolChanged -= UpdateTool;
-        carWash.OnFeedback -= ShowFeedback;
         carWash.OnLevelChanged -= UpdateLevel;
         carWash.OnWashCompleted -= ShowCompleted;
     }
@@ -67,17 +64,10 @@ public class WashUI : MonoBehaviour
         spongeButton.image.color = tool == WashTool.Sponge ? selectedButtonColor : normalButtonColor;
         waterButton.image.color = tool == WashTool.Water ? selectedButtonColor : normalButtonColor;
         microfiberButton.image.color = tool == WashTool.Microfiber ? selectedButtonColor : normalButtonColor;
-        hintText.text = string.Format("Tool: {0} — hold LMB on spots", tool);
-    }
-
-    private void ShowFeedback(string message)
-    {
-        hintText.text = message;
     }
 
     private void ShowCompleted()
     {
-        hintText.text = "Car is spotless! (100%)";
         nextCarButton.gameObject.SetActive(true);
     }
 }

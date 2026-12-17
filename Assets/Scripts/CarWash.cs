@@ -18,7 +18,6 @@ public class CarWash : MonoBehaviour
 
     public event Action<float> OnCleanlinessChanged;
     public event Action<WashTool> OnToolChanged;
-    public event Action<string> OnFeedback;
     public event Action<Vector3, string> OnFeedbackAt;
     public event Action<Vector3, WashTool> OnSpotCleaned;
     public event Action<int, int, string> OnLevelChanged;
@@ -62,10 +61,7 @@ public class CarWash : MonoBehaviour
     {
         bool cleaned = spot.TryClean(currentTool, out string message);
         if (!string.IsNullOrEmpty(message))
-        {
-            OnFeedback?.Invoke(message);
             OnFeedbackAt?.Invoke(spot.transform.position, message);
-        }
 
         if (!cleaned)
             return false;
